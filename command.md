@@ -57,3 +57,10 @@ kubectl logs deployment/prometheus-deployment
 
 kubectl delete -f prometheus-deployment.yaml
 kubectl delete -f prometheus-service.yaml
+
+Promethus GUI
+<img width="953" height="377" alt="image" src="https://github.com/user-attachments/assets/e8382e89-f657-43ce-b8bc-26ad8c1a3802" />
+
+
+Grafana GUI
+<img width="712" height="415" alt="image" src="https://github.com/user-attachments/assets/2d335a81-8c95-4fd0-9635-a2993d0661d7" />
